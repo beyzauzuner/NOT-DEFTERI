@@ -1,0 +1,5 @@
+kayitlar.txt
+kayitlar.txt.tmp
+cmake-build-*/
+build/
+.idea/

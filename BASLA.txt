@@ -1,0 +1,42 @@
+NOT DEFTERI | ILK CALISTIRMA
+
+1. ZIP'i yeni bir klasore cikart. Eski projenin uzerine acma.
+2. CLion'da File > Open ile CMakeLists.txt'nin bulundugu notdefteri klasorunu ac.
+   C++20 destekleyen derleyici gerekir. Hedef: uygulama.
+   Klavyeden giris icin calistirma ayarlarinda "Redirect input from" kapali olmali.
+   Eski test senaryosunu giris olarak secme.
+3. Program acildiginda asagidaki iki yoldan birini kullan. Her cevaptan sonra Enter'a bas.
+
+HAZIR LISTE
+7 ile tests/menu.txt dosyasini bir kez yukle. 8 ile ogrencileri gor.
+9 ile numara ara, 5 ile karneye bak. 12 koddaki eski ornekleri yukler.
+Test icin kullanilan eski, kasitli hatalar iceren dosya tests/menu_senaryo.txt adiyla korundu.
+Bu dosya gercek ogrenci listesi degildir. Kisisel bilgileri paylasmadan once kontrol et.
+
+YENI OGRENCI
+1 sec. Numaraya 111222, ada Ece, soyada Kara gir.
+Kaydedildi yazinca 8 ile listele. 9 secip 111222 yaz. Ece Kara (000111222) gorunur.
+6 rakamin basina 000 eklenir; okul::Ogrenci her zaman 9 rakam dogrular.
+9 rakamli baska bir numara kullanirsan tamamini gir. Ornegin 202111222 farkli bir ogrencidir.
+3 yeni ogrenci olusturmaz; 1 ile eklenmis ogrenciyi 2 ile tanimlanmis derse kaydeder.
+Yalnizca ogrenci eklediysen karne henuz bos olabilir. 4 ile not girebilirsin.
+
+KAYIT NEREDE?
+Ogrenci, ders, derse kayit ve notlar proje ana klasorundeki kayitlar.txt dosyasinda tutulur.
+0 ile cikip ayni klasordeki uygulamayi yeniden calistir. 7'ye gerek yok; dogrudan 8'e bas.
+Dosya ilk basarili kayitta olusur. Eski surumde kapaninca kaybolan girisler geri getirilemez.
+Liste yuklerken bir numara veya ders kodu cakisirsa islem iptal edilir, onceki kayitlar korunur.
+Ayni dosyayi eszamanli iki uygulamada kullanma. Dosya duz metindir.
+Baska bilgisayara tasirken program kapaliyken kayitlar.txt dosyasini ayrica kopyala.
+Teslimde veya paylasimda kisisel kayitlari gonderme. Sifirlamak istersen program kapaliyken
+kayitlar.txt dosyasini proje disina yedekle ve dosyanin adini degistir.
+Otomatik kayit olmadan calistirmak icin program argumani: --gecici
+
+GELISTIRME / TEST
+  cmake -S . -B build
+  cmake --build build
+  ctest --test-dir build --output-on-failure
+
+Duzeltme: src/main.cpp icinde kisa numara girisi, dosyadan liste yukleme ve otomatik kayit;
+src/ogrenci_rehberi.cpp icinde hata metni. Bazi eski Windows kaynak metinleri UTF-8'e
+donusturuldu. tests/kayit.cmake ekleme, arama ve yeniden acmayi ayri kayitla sinar.

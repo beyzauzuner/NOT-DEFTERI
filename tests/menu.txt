@@ -1,0 +1,96 @@
+1
+000453727
+Kevser
+Aydin
+1
+000458383
+Halimenur
+Alidayioglu
+1
+000453711
+Hatice Beyza
+Uzuner
+2
+BILB2001
+Yazilim Gelistirme I
+5
+3
+000453727
+BILB2001
+3
+000458383
+BILB2001
+3
+000453711
+BILB2001
+4
+000453727
+BILB2001
+1
+Ara Sinav
+40
+78
+4
+000453727
+BILB2001
+2
+Lab Odevleri
+20
+90
+1
+4
+000453727
+BILB2001
+3
+Donem Projesi
+40
+85
+90
+4
+000458383
+BILB2001
+1
+Ara Sinav
+40
+90
+4
+000458383
+BILB2001
+2
+Lab Odevleri
+20
+90
+0
+4
+000458383
+BILB2001
+3
+Donem Projesi
+40
+90
+90
+4
+000453711
+BILB2001
+1
+Ara Sinav
+40
+85
+4
+000453711
+BILB2001
+2
+Lab Odevleri
+20
+85
+0
+4
+000453711
+BILB2001
+3
+Donem Projesi
+40
+85
+85
+8
+0
